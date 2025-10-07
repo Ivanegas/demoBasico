@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="min-h-screen flex flex-col items-center justify-between p-12 pb-24">
+        <!-- Header -->
+        <div class="w-full flex justify-between items-start">
+            <!-- Clock -->
+            <div class="text-white">
+                <div class="text-6xl font-light mb-1" id="clock"></div>
+                <div class="text-lg opacity-80" id="date"></div>
+            </div>
+
+            <!-- Weather -->
+            <div class="absolute top-8 right-48 text-white">
+                <div class="text-lg">23° / 21° C</div>
+                <div class="text-sm opacity-80">RM 1</div>
+            </div>
+
+            <!-- Language Switch -->
+            <div class="absolute top-8 right-8 text-white flex items-center space-x-4">
+                <div class="flex items-center space-x-2">
+                    <button id="lang-es" class="font-bold border-b-2 border-white">ES</button>
+                    <span class="text-white opacity-50">|</span>
+                    <button id="lang-en" class="opacity-50">EN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome Section -->
+        <div class="text-center mt-12" id="test">
+            <div class="hotel-logo">
+                <img src="assets/img/logos/Holiday-Inn-Symbol.png" alt="Logo del hotel">
+            </div>
+
+            <h1 class="welcome-text">Buenas tardes</h1>
+            <p class="subtitle-text">Le deseamos una agradable estancia</p>
+
+            <!-- Static Menu -->
+            <div class="static-menu-container" id="menuItems"></div>
+        </div>
+
+        <div></div> <!-- Spacer -->
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
